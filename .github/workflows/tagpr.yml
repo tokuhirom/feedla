@@ -11,6 +11,12 @@ permissions:
   issues: read
   actions: write
 
+# 連続して main にマージすると tagpr が並行実行され、作業ブランチ (tagpr-temp) を
+# 互いに消し合って失敗するため、直列に実行する。
+concurrency:
+  group: tagpr
+  cancel-in-progress: false
+
 jobs:
   tagpr:
     runs-on: ubuntu-latest
