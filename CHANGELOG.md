@@ -1,5 +1,9 @@
 # Changelog
 
+## [v2026.1219.1](https://github.com/tokuhirom/feedla/compare/v2026.1219.0...v2026.1219.1) - 2026-12-19
+
+- Immutable Releases に対応したリリース手順に変更する by @tokuhirom in https://github.com/tokuhirom/feedla/pull/271
+
 ## [v2026.1219.0](https://github.com/tokuhirom/feedla/compare/v2026.1016.0...v2026.1219.0) - 2026-12-19
 
 - build(deps-dev): Bump vite from 8.2.1 to 8.2.4 in /web by @dependabot[bot] in https://github.com/tokuhirom/feedla/pull/246
