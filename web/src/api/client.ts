@@ -170,8 +170,7 @@ export function listEntries(
 }
 
 export type GroupEntriesFilter =
-  | { folderId: number | null }
-  | { rating: number }
+  { folderId: number | null } | { rating: number }
 
 // Backs "read everything in this folder/priority level at once" -- the
 // sidebar's group headers link here instead of a single subscription.
