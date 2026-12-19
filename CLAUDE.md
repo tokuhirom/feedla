@@ -54,7 +54,8 @@ feedla の開発運用に関する指示。設計・アーキテクチャは doc
   (CI が通り次第、ユーザーの追加確認なしに自動でマージされる)。
 - tagpr のリリース PR (`tagpr-from-*`) も同じ auto-merge 運用に乗る。
   tagpr は `GITHUB_TOKEN` で動かしているため、リリース PR 上の `pull_request` ワークフロー(ci)は
-  承認待ちで作成され、write 権限を持つユーザーが Actions 画面で承認するまで走らない。
+  承認待ちで作成されて走らない。代わりに `tagpr.yml` がリリース PR のブランチに対して ci を
+  `workflow_dispatch` で起動し、そのチェック結果で auto-merge が進む。
   また、タグ push は別ワークフローを起動しないので、`release.yml` は `tagpr.yml` から
   `workflow_call` で呼び出している(手動リカバリは `workflow_dispatch` でタグを指定)。
 - 作業開始前に `git fetch && git log HEAD..origin/main` で最新化を確認し、必要なら

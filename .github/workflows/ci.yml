@@ -5,6 +5,8 @@ on:
     branches:
       - main
   pull_request:
+  # tagpr.yml がリリース PR のブランチに対して起動する
+  workflow_dispatch:
 
 concurrency:
   group: ci-${{ github.workflow }}-${{ github.ref }}
