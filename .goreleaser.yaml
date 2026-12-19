@@ -31,8 +31,10 @@ archives:
 checksum:
   name_template: checksums.txt
 
+# tagpr はリリースを作らない(.tagpr の release = false)ので、リリースノートは
+# GoReleaser が GitHub の自動生成ノートで作る。
 changelog:
-  disable: true
+  use: github-native
 
 dockers:
   - id: feedla-linux-amd64
@@ -67,6 +69,3 @@ docker_manifests:
     image_templates:
       - "ghcr.io/tokuhirom/feedla:{{ .Version }}-amd64"
       - "ghcr.io/tokuhirom/feedla:{{ .Version }}-arm64"
-
-release:
-  mode: append

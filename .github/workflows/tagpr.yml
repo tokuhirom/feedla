@@ -33,7 +33,9 @@ jobs:
       # GITHUB_TOKEN で作られたリリース PR の pull_request ワークフローは承認待ちになり
       # 自動では走らないため、ci を workflow_dispatch でリリース PR のブランチに対して起動する。
       - name: Run ci on release PR
-        if: steps.tagpr.outputs.pull_request != ''
+        # On the run that tags a merged release PR, tagpr still reports that PR,
+        # but its branch is gone, so dispatching CI fails and skips the release.
+        if: steps.tagpr.outputs.tag == '' && steps.tagpr.outputs.pull_request != ''
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           HEAD_REF: ${{ fromJSON(steps.tagpr.outputs.pull_request).head.ref }}
