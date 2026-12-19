@@ -1,5 +1,25 @@
 # Changelog
 
+## [v2026.1219.0](https://github.com/tokuhirom/feedla/compare/v2026.1016.0...v2026.1219.0) - 2026-12-19
+
+- build(deps-dev): Bump vite from 8.2.1 to 8.2.4 in /web by @dependabot[bot] in https://github.com/tokuhirom/feedla/pull/246
+- build(deps): Bump undici from 8.10.0 to 8.12.3 in /web by @dependabot[bot] in https://github.com/tokuhirom/feedla/pull/247
+- build(deps-dev): Bump vite from 8.2.4 to 8.2.6 in /web by @dependabot[bot] in https://github.com/tokuhirom/feedla/pull/248
+- ci: リリース PR の ci を tagpr から workflow_dispatch で起動する by @tokuhirom in https://github.com/tokuhirom/feedla/pull/250
+- ci: Dependabot のバージョン更新を設定する by @tokuhirom in https://github.com/tokuhirom/feedla/pull/251
+- build(deps): Bump actions/checkout from 4.4.0 to 7.0.1 by @dependabot[bot] in https://github.com/tokuhirom/feedla/pull/267
+- build(deps): Bump docker/setup-qemu-action from 3.7.0 to 4.4.0 by @dependabot[bot] in https://github.com/tokuhirom/feedla/pull/266
+- build(deps): Bump pnpm/action-setup from 4.3.0 to 6.1.1 by @dependabot[bot] in https://github.com/tokuhirom/feedla/pull/265
+- build(deps): Bump actions/setup-node from 4.4.0 to 7.2.0 by @dependabot[bot] in https://github.com/tokuhirom/feedla/pull/264
+- build(deps-dev): Bump vitest from 4.1.11 to 5.1.2 in /web by @dependabot[bot] in https://github.com/tokuhirom/feedla/pull/263
+- build(deps): Bump preact from 10.29.8 to 11.3.0 in /web by @dependabot[bot] in https://github.com/tokuhirom/feedla/pull/261
+- build(deps-dev): Bump @biomejs/biome from 2.5.8 to 2.6.11 in /web by @dependabot[bot] in https://github.com/tokuhirom/feedla/pull/259
+- build(deps-dev): Bump @playwright/test from 1.62.1 to 1.66.0 in /e2e by @dependabot[bot] in https://github.com/tokuhirom/feedla/pull/257
+- build(deps): Bump golang.org/x/text from 0.41.0 to 0.45.0 by @dependabot[bot] in https://github.com/tokuhirom/feedla/pull/256
+- build(deps): Bump codeberg.org/readeck/go-readability/v2 from 2.1.2 to 2.1.3 by @dependabot[bot] in https://github.com/tokuhirom/feedla/pull/252
+- build(deps): bump Go modules, web dev deps and setup-buildx-action by @tokuhirom in https://github.com/tokuhirom/feedla/pull/268
+- ci: tagpr を直列に実行する by @tokuhirom in https://github.com/tokuhirom/feedla/pull/269
+
 ## [v2026.1015.1](https://github.com/tokuhirom/feedla/compare/v2026.1015.0...v2026.1015.1) - 2026-10-15
 
 - build(deps-dev): Bump vitest from 4.1.10 to 4.1.11 in /web by @dependabot[bot] in https://github.com/tokuhirom/feedla/pull/236
