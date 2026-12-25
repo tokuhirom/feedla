@@ -19,7 +19,7 @@
   "devDependencies": {
     "@biomejs/biome": "2.6.11",
     "@preact/preset-vite": "^2.10.6",
-    "@testing-library/jest-dom": "^7.0.1",
+    "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/preact": "^3.2.4",
     "@types/node": "^26.6.12",
     "jsdom": "^30.0.1",
