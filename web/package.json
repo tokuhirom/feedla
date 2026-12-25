@@ -13,7 +13,7 @@
     "lint:fix": "biome check --write ."
   },
   "dependencies": {
-    "@preact/signals": "^2.4.1",
+    "@preact/signals": "^2.12.0",
     "preact": "^11.3.0"
   },
   "devDependencies": {
