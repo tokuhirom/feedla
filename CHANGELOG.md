@@ -1,5 +1,24 @@
 # Changelog
 
+## [v2026.1229.0](https://github.com/tokuhirom/feedla/compare/v2026.1219.1...v2026.1229.0) - 2026-12-29
+
+- build(deps): Bump Songmu/tagpr from 1.20.1 to 1.22.1 by @dependabot[bot] in https://github.com/tokuhirom/feedla/pull/273
+- build(deps): Bump docker/login-action from 3.7.0 to 4.8.0 by @dependabot[bot] in https://github.com/tokuhirom/feedla/pull/274
+- build(deps): Bump golangci/golangci-lint-action from d583c34f0599d37dbac4a198b9c83201be380893 to ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a by @dependabot[bot] in https://github.com/tokuhirom/feedla/pull/275
+- build(deps): Bump actions/download-artifact from 4.3.0 to 8.0.2 by @dependabot[bot] in https://github.com/tokuhirom/feedla/pull/276
+- build(deps): Bump goreleaser/goreleaser-action from 6.4.0 to 7.3.0 by @dependabot[bot] in https://github.com/tokuhirom/feedla/pull/277
+- build(deps-dev): Bump @playwright/test from 1.66.0 to 1.66.1 in /e2e by @dependabot[bot] in https://github.com/tokuhirom/feedla/pull/278
+- build(deps): Bump @preact/signals from 2.11.0 to 2.12.0 in /web by @dependabot[bot] in https://github.com/tokuhirom/feedla/pull/279
+- build(deps-dev): Bump typescript from 7.0.2 to 7.1.2 in /web by @dependabot[bot] in https://github.com/tokuhirom/feedla/pull/280
+- build(deps-dev): Bump @testing-library/jest-dom from 7.0.1 to 8.0.0 in /web by @dependabot[bot] in https://github.com/tokuhirom/feedla/pull/282
+- build(deps): Bump github.com/johannesboyne/gofakes3 from 1.2.0 to 1.4.0 by @dependabot[bot] in https://github.com/tokuhirom/feedla/pull/284
+- build(deps): Bump modernc.org/sqlite from 1.56.0 to 1.64.0 by @dependabot[bot] in https://github.com/tokuhirom/feedla/pull/285
+- build(deps): Bump github.com/aws/aws-sdk-go-v2 from 1.43.6 to 1.51.1 by @dependabot[bot] in https://github.com/tokuhirom/feedla/pull/287
+- build(deps-dev): Bump jsdom from 30.0.1 to 31.3.0 in /web by @dependabot[bot] in https://github.com/tokuhirom/feedla/pull/281
+- build(deps): Bump github.com/aws/aws-sdk-go-v2/credentials from 1.19.36 to 1.22.3 by @dependabot[bot] in https://github.com/tokuhirom/feedla/pull/288
+- build(deps-dev): Bump @testing-library/preact from 3.2.4 to 3.2.6 in /web by @dependabot[bot] in https://github.com/tokuhirom/feedla/pull/283
+- build(deps): Bump github.com/aws/aws-sdk-go-v2/service/s3 from 1.107.2 to 1.119.3 by @dependabot[bot] in https://github.com/tokuhirom/feedla/pull/286
+
 ## [v2026.1219.1](https://github.com/tokuhirom/feedla/compare/v2026.1219.0...v2026.1219.1) - 2026-12-19
 
 - Immutable Releases に対応したリリース手順に変更する by @tokuhirom in https://github.com/tokuhirom/feedla/pull/271
