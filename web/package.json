@@ -23,7 +23,7 @@
     "@testing-library/preact": "^3.2.4",
     "@types/node": "^26.6.12",
     "jsdom": "^30.0.1",
-    "typescript": "~7.0.2",
+    "typescript": "~7.1.2",
     "vite": "^8.2.6",
     "vitest": "^5.1.2"
   }
