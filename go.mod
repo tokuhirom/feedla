@@ -5,7 +5,7 @@ go 1.26.6
 require (
 	codeberg.org/readeck/go-readability/v2 v2.1.3
 	github.com/andybalholm/cascadia v1.3.5
-	github.com/aws/aws-sdk-go-v2 v1.51.2
+	github.com/aws/aws-sdk-go-v2 v1.51.3
 	github.com/aws/aws-sdk-go-v2/credentials v1.22.3
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.119.3
 	github.com/johannesboyne/gofakes3 v1.4.0
@@ -27,7 +27,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/internal/checksum v1.11.21 // indirect
 	github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.20 // indirect
 	github.com/aws/aws-sdk-go-v2/service/internal/s3shared v1.21.2 // indirect
-	github.com/aws/smithy-go v1.32.0 // indirect
+	github.com/aws/smithy-go v1.33.0 // indirect
 	github.com/aymerick/douceur v0.2.0 // indirect
 	github.com/dustin/go-humanize v1.1.0 // indirect
 	github.com/go-shiori/dom v0.0.0-20230515143342-73569d674e1c // indirect
